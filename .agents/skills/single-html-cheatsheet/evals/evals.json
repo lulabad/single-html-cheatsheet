@@ -1,0 +1,54 @@
+{
+  "skill_name": "single-html-cheatsheet",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Research the Python package 'requests' and create three standalone HTML cheatsheets with identical content but different layouts. Include installation, first request, common methods, timeout handling, sessions, errors, and official links.",
+      "expected_output": "Creates three self-contained .html files with identical requests content, row-wise scan order, no empty final grid row, no awkward command wrapping, and readable code blocks.",
+      "files": [],
+      "expectations": [
+        "Each output is a single standalone HTML file with inline CSS and no external assets.",
+        "All variants contain the same sections and facts.",
+        "Commands and inline code avoid awkward wrapping while code blocks preserve indentation.",
+        "The visual order prioritizes the most important sections across the first row.",
+        "No grid row has accidental empty cells at the default layout or responsive breakpoints."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Create a one-file HTML cheatsheet for using an espresso machine at home. Include prerequisites, grind/dose/tamp basics, brew ratio, step-by-step operation, cleaning, troubleshooting, safety notes, and placeholders for model-specific controls.",
+      "expected_output": "Creates one self-contained HTML cheatsheet optimized for quick product operation lookup, with clear steps, preserved quantities/timing, warnings, troubleshooting, and efficient use of grid space.",
+      "files": [],
+      "expectations": [
+        "The output is a single standalone HTML file.",
+        "Quantities, times, control labels, and model placeholders remain readable and do not split inside tokens.",
+        "Step-by-step operation and cleaning procedures remain human-readable and in the correct sequence.",
+        "No grid row contains accidental blank cells, including rows before full-width sections."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Make a compact single HTML cheatsheet for preparing shakshuka for four people. Include ingredients, prep, cooking sequence, timing, doneness cues, substitutions, serving notes, and common mistakes.",
+      "expected_output": "Creates one self-contained HTML recipe cheatsheet with ingredients, ordered steps, timing, cues, substitutions, and mistakes organized for fast cooking reference.",
+      "files": [],
+      "expectations": [
+        "The output is a single standalone HTML file.",
+        "Ingredient quantities, temperatures, and times stay readable.",
+        "The cooking sequence remains in the correct order.",
+        "Layout rules preserve row-wise reading order and avoid wasted cells in every row."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I have notes about our internal incident response process. Turn them into a compact single HTML cheatsheet for engineers. Use placeholders where details are missing rather than inventing content.",
+      "expected_output": "Creates a single HTML cheatsheet structure that is general, compact, and honest about missing information.",
+      "files": [],
+      "expectations": [
+        "The cheatsheet does not invent missing facts.",
+        "The content is organized by action priority and fast lookup.",
+        "Layout rules preserve row-wise reading order and avoid wasted cells in every row.",
+        "The output remains a standalone HTML file."
+      ]
+    }
+  ]
+}
